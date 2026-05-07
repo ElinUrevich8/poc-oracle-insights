@@ -1,0 +1,14 @@
+# Core ML Engine
+numpy<1.27
+torch==2.2.2
+
+# NLP & Embeddings
+transformers<4.41.0
+sentence-transformers<3.0.0
+
+# MLOps & Data Management
+mlflow
+pandas
+
+# Vector Database (Local memory for our Oracle)
+faiss-cpu
